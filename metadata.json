@@ -1,0 +1,6 @@
+{
+  "name": "Tes Kepribadian Mendalam",
+  "description": "sebuah aplikasi tes kepribadian mendalam yang mendeteksi fungsi kognitif, Enneagram, Big Five, HEXACO, AP, Socionics, DISC, RIASEC, dan 20+ indikasi psikologis lainnya secara interaktif dengan antarmuka geser kartu (swipe ui) modern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
